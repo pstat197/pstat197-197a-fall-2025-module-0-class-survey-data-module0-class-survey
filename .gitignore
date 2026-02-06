@@ -38,3 +38,7 @@ vignettes/*.pdf
 
 # R Environment Variables
 .Renviron
+
+.venv/
+# As asked by Slides
+.DS_Store
